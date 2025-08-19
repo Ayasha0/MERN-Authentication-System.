@@ -1,0 +1,9 @@
+express - used to create our app
+cors - allow us to connect backend with frontend
+dotenv - help us to store environment variables
+nodemon - help us to restart backend whenever their is changes in code file
+jsonwebtoken - used to create token for authentication
+mongoose - help us to connect with mongoDb database
+bcryptjs - used to encrypt password and save it in database for security purpose
+nodemailer - help us to send the emails
+cookie-parser - help us to send the cookies in the API response
